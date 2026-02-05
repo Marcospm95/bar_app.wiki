@@ -28,7 +28,7 @@
 
 ---
 
-## Despliegue para Ios  
+## Despliegue para iOS  
 
 Requisitos:  
 
